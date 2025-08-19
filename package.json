@@ -1,0 +1,16 @@
+{
+  "name": "reserva-libros-selenium-min",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Selenium WebDriver + Mocha kit for Reserva de Libros",
+  "scripts": {
+    "test": "mocha tests/**/*.test.js --timeout 60000",
+    "test:headless": "HEADLESS=1 mocha tests/**/*.test.js --timeout 60000",
+    "test:smoke": "mocha tests/smoke.test.js --timeout 30000"
+  },
+  "devDependencies": {
+    "chromedriver": "^138.0.5",
+    "mocha": "^10.4.0",
+    "selenium-webdriver": "^4.23.0"
+  }
+}
